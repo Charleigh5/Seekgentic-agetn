@@ -106,7 +106,8 @@
 
 
 
-- [-] 3.1 Implement neural network visualization
+- [x] 3.1 Implement neural network visualization
+
 
 
 
