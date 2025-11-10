@@ -106,7 +106,10 @@
 
 
 
-- [ ] 3.1 Implement neural network visualization
+- [-] 3.1 Implement neural network visualization
+
+
+
   - Create particle system using Three.js Points for thought flow
   - Connect to existing reasoning data from /latest_answer endpoint
   - Build branching pathways showing decision trees from agent reasoning

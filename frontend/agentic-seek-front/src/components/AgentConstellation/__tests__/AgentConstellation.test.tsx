@@ -1,4 +1,5 @@
-import { screen, waitFor } from '@testing-library/react'
+import { waitFor } from '@testing-library/react'
+import { vi } from 'vitest'
 import {
   render,
   ThreeTestWrapper,
@@ -12,10 +13,10 @@ import { useGetLatestAnswerQuery } from '@/store/api/apiSlice'
 import { useSelector } from 'react-redux'
 
 vi.mock('react-redux', async () => {
-  const actual = await vi.importActual('react-redux')
+  const actual = await vi.importActual('react-redux') // Import actual module to retain original functionalities
   return {
     ...actual,
-    useSelector: vi.fn(),
+    useSelector: vi.fn(), // Mock useSelector specifically
   }
 })
 
@@ -25,6 +26,7 @@ vi.mock('@/store/api/apiSlice', () => ({
     data: null,
     isLoading: false,
     error: null,
+    refetch: vi.fn(),
   })),
 }))
 
@@ -89,7 +91,7 @@ describe('AgentConstellation Integration Tests', () => {
         isLoading: false,
         error: null,
         refetch: vi.fn(),
-      })
+      } as any)
 
       const defaultAgents = createDefaultAgents()
       const initialState = {
@@ -128,7 +130,7 @@ describe('AgentConstellation Integration Tests', () => {
         isLoading: false,
         error: null,
         refetch: vi.fn(),
-      })
+      } as any)
 
       const defaultAgents = createDefaultAgents()
       const initialState = {
@@ -362,7 +364,7 @@ describe('AgentConstellation Integration Tests', () => {
         isLoading: false,
         error: { message: 'Network error' },
         refetch: vi.fn(),
-      })
+      } as any)
 
       const defaultAgents = createDefaultAgents()
       const initialState = {
@@ -392,7 +394,7 @@ describe('AgentConstellation Integration Tests', () => {
         isLoading: false,
         error: null,
         refetch: vi.fn(),
-      })
+      } as any)
 
       const defaultAgents = createDefaultAgents()
       const initialState = {
