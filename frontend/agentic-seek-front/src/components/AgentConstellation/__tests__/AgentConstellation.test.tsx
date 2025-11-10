@@ -1,5 +1,4 @@
-import React from 'react'
-import { screen, waitFor, fireEvent } from '@testing-library/react'
+import { screen, waitFor } from '@testing-library/react'
 import {
   render,
   ThreeTestWrapper,
@@ -89,6 +88,7 @@ describe('AgentConstellation Integration Tests', () => {
         data: mockApiResponse,
         isLoading: false,
         error: null,
+        refetch: vi.fn(),
       })
 
       const defaultAgents = createDefaultAgents()
@@ -127,6 +127,7 @@ describe('AgentConstellation Integration Tests', () => {
         data: mockApiResponse,
         isLoading: false,
         error: null,
+        refetch: vi.fn(),
       })
 
       const defaultAgents = createDefaultAgents()
@@ -360,6 +361,7 @@ describe('AgentConstellation Integration Tests', () => {
         data: null,
         isLoading: false,
         error: { message: 'Network error' },
+        refetch: vi.fn(),
       })
 
       const defaultAgents = createDefaultAgents()
@@ -389,6 +391,7 @@ describe('AgentConstellation Integration Tests', () => {
         data: {}, // Empty response
         isLoading: false,
         error: null,
+        refetch: vi.fn(),
       })
 
       const defaultAgents = createDefaultAgents()

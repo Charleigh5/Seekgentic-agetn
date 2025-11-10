@@ -1,4 +1,3 @@
-import React from 'react'
 import { vi } from 'vitest'
 import { render, ThreeTestWrapper, mockWebGLContext, mockAnimationFrame } from '@/utils/testUtils'
 import { ReasoningDisplay3D } from '../ReasoningDisplay3D'

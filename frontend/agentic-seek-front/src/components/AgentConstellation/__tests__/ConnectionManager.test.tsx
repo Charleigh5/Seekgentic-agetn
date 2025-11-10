@@ -1,4 +1,4 @@
-import React from 'react'
+import { vi } from 'vitest'
 import { render, ThreeTestWrapper, mockWebGLContext, mockAnimationFrame } from '@/utils/testUtils'
 import { ConnectionManager } from '../ConnectionManager'
 import { createDefaultAgents } from '@/utils/agentUtils'
