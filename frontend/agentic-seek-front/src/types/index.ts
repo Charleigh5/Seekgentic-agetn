@@ -26,6 +26,7 @@ export interface ResponseData {
   uid?: string
   screenshot?: string
   screenshotTimestamp?: number
+  reasoning?: string
 }
 
 // 3D and Neural Interface types
